@@ -11,8 +11,8 @@ One index for the new, executed RSI evidence. Every number below is in `index.js
 | CAP-2 | capacity 32–512 over 160 behaviours | 126,000 | admission **1.000 at 160**; growth 1.000 at 256 | **PARTIAL** (H3 seed-dependent) | [link](https://github.com/cainstudio/cain-42-rsi-capacity-scaling) |
 | ARC-AGI | frontier external benchmark | 520 | ARC-AGI-1 **10/400 (2.5%)**; ARC-AGI-2 **0/120** | not AGI | [link](https://github.com/cainstudio/cain-42-benchmark-arc-agi) |
 | NAME-CLAIM | is CAIN-42 an AGI–RSI superorganism? | 0 | five declared criteria fail | **NOT supported** | [link](https://github.com/cainstudio/cain-42-agi-rsi-claim-audit) |
-| FRONTIER-RUN | Sonnet 5.5 on ARC-AGI-1, $3.19 balance | 150 | 68 answered, 82 credit-blocked, 34 parseable, 0 correct | **BLOCKED_CREDIT** | [link](https://github.com/cainstudio/cain-42-arc-credit-run-2026-12-04) |
-| SONNET-VS-DSL | same 150 tasks, model vs local DSL | 300 | Sonnet 0/34 parseable; E280 DSL 4/150 at $0 | descriptive, not a ranking | [link](https://github.com/cainstudio/cain-42-arc-sonnet-vs-dsl) |
+| FRONTIER-RUN | Sonnet 5.5 on ARC-AGI-1, $3.19 balance | 150 | 68 answered, 82 credit-blocked, **29/34 parseable exact**; 29/150 lower bound | **BLOCKED_CREDIT_CORRECTED** | [link](https://github.com/cainstudio/cain-42-arc-credit-run-2026-12-04) |
+| SONNET-VS-DSL | same 150 tasks, model vs local DSL | 300 | Sonnet 29/34; E280 DSL 4/150 at $0 | descriptive, not a ranking | [link](https://github.com/cainstudio/cain-42-arc-sonnet-vs-dsl) |
 
 ## What the evidence supports
 

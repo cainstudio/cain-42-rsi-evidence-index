@@ -46,15 +46,15 @@
    "id": "FRONTIER-RUN",
    "question": "what does a frontier model do on ARC-AGI-1 with $3.19?",
    "runs": 150,
-   "result": "68 answered, 82 credit-blocked, 34 parseable, 0 correct, $1.61",
-   "status": "BLOCKED_CREDIT",
+   "result": "68 answered, 82 credit-blocked, 34 parseable, 29 exact (85.3%); 29/150 lower bound (19.3%); $1.61",
+   "status": "BLOCKED_CREDIT_CORRECTED",
    "repo": "https://github.com/cainstudio/cain-42-arc-credit-run-2026-12-04"
   },
   {
    "id": "SONNET-VS-DSL",
    "question": "same 150 ARC tasks: Sonnet vs local DSL",
    "runs": 300,
-   "result": "Sonnet 34 parseable/0 correct; E280 DSL 4/150 at $0",
+   "result": "Sonnet 29/34 parseable exact (85.3%), 29/150 lower bound; E280 DSL 4/150 at $0",
    "status": "DESCRIPTIVE_NOT_A_BENCHMARK",
    "repo": "https://github.com/cainstudio/cain-42-arc-sonnet-vs-dsl"
   }
