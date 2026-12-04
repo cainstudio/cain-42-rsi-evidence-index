@@ -57,6 +57,22 @@
    "result": "Sonnet 29/34 parseable exact (85.3%), 29/150 lower bound; E280 DSL 4/150 at $0",
    "status": "DESCRIPTIVE_NOT_A_BENCHMARK",
    "repo": "https://github.com/cainstudio/cain-42-arc-sonnet-vs-dsl"
+  },
+  {
+   "id": "ARC-LEDGER",
+   "question": "every ARC-AGI-1 result, scoped",
+   "runs": 950,
+   "result": "2/400, 3/400, E280 10/400 full; Sonnet 29/150 lower bound (29/34 parseable)",
+   "status": "MIXED_SCOPES",
+   "repo": "https://github.com/cainstudio/cain-42-arc-results-ledger"
+  },
+  {
+   "id": "SCORING-BUG",
+   "question": "why the Sonnet run recorded 0",
+   "runs": 34,
+   "result": "buggy scorer 0, fixed scorer 29",
+   "status": "CORRECTED",
+   "repo": "https://github.com/cainstudio/cain-42-arc-scoring-bug"
   }
  ]
 }
