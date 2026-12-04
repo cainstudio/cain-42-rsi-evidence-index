@@ -22,7 +22,7 @@ def main():
     if fr["status"]!="BLOCKED_CREDIT" or fr["benchmark_score"] is not None: failures.append("frontier run")
     if cmp_["status"]!="DESCRIPTIVE_NOT_A_BENCHMARK": failures.append("sonnet vs dsl")
     seen={e["id"] for e in idx["entries"]}
-    for need in ("EXP-3","CAP-1","CAP-2","ARC-AGI","NAME-CLAIM","FRONTIER-RUN","SONNET-VS-DSL","ARC-LEDGER","SCORING-BUG","RETENTION","SIA-DISCOVERY","SUPERORGANISM-LOOP","DECISION-GOV"):
+    for need in ("EXP-3","CAP-1","CAP-2","ARC-AGI","NAME-CLAIM","FRONTIER-RUN","SONNET-VS-DSL","ARC-LEDGER","SCORING-BUG","RETENTION","SIA-DISCOVERY","SUPERORGANISM-LOOP","DECISION-GOV","REAL-WORKLOAD","NAME-EVIDENCE","COGNITIVE-ORGANISM"):
         if need not in seen: failures.append("missing "+need)
     print(json.dumps({"entries":len(seen),"cap1_growth128":cap1["pooled_rates"]["128"]["GROW"],
                       "cap2_admit160":cap2["pooled_rates"]["160"]["ADMIT"],"arc1":f"{a1['test_exact_solved']}/{a1['total_tasks']}",

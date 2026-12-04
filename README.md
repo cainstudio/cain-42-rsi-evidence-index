@@ -20,6 +20,9 @@ One index for the new, executed RSI evidence. Every number below is in `index.js
 | SIA-DISCOVERY | SIA line sealed bundles | 22 | allocation/discovery evidence | mirror | [link](https://github.com/cainstudio/cain-42-rsi-discovery-line) |
 | SUPERORGANISM-LOOP | SML-1..2 | 2 | loop efficiency evidence | mirror | [link](https://github.com/cainstudio/cain-42-superorganism-loop-evidence) |
 | DECISION-GOV | decision-line sealed bundles | 9 | manifests/registries/proxy constraints | mirror | [link](https://github.com/cainstudio/cain-42-decision-governance-line) |
+| REAL-WORKLOAD | real data/code sealed bundles | 4 | enforcement on real inputs | mirror | [link](https://github.com/cainstudio/cain-42-real-workload-evidence) |
+| NAME-EVIDENCE | name docket sealed bundles | 2 | the name claim record | mirror | [link](https://github.com/cainstudio/cain-42-name-evidence-line) |
+| COGNITIVE-ORGANISM | organism sealed bundles | 11 | curriculum/composition/receipts | mirror | [link](https://github.com/cainstudio/cain-42-cognitive-organism-line) |
 
 ## What the evidence supports
 

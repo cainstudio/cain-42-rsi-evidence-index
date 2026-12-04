@@ -113,6 +113,30 @@
    "result": "9 sealed bundles mirrored",
    "status": "SEALED_MIRROR",
    "repo": "https://github.com/cainstudio/cain-42-decision-governance-line"
+  },
+  {
+   "id": "REAL-WORKLOAD",
+   "question": "governed reads on real data and real code",
+   "runs": 0,
+   "result": "4 sealed bundles mirrored",
+   "status": "SEALED_MIRROR",
+   "repo": "https://github.com/cainstudio/cain-42-real-workload-evidence"
+  },
+  {
+   "id": "NAME-EVIDENCE",
+   "question": "the AGI-RSI superorganism name docket",
+   "runs": 0,
+   "result": "2 sealed bundles mirrored",
+   "status": "SEALED_MIRROR",
+   "repo": "https://github.com/cainstudio/cain-42-name-evidence-line"
+  },
+  {
+   "id": "COGNITIVE-ORGANISM",
+   "question": "curriculum, composition, receipts, headroom",
+   "runs": 0,
+   "result": "11 sealed bundles mirrored",
+   "status": "SEALED_MIRROR",
+   "repo": "https://github.com/cainstudio/cain-42-cognitive-organism-line"
   }
  ]
 }
