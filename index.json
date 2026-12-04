@@ -81,6 +81,38 @@
    "result": "6/6 PASS; SHAs recorded",
    "status": "RECORD_LEVEL_REPLICATION",
    "repo": "https://github.com/cainstudio/cain-42-rsi-replication-2026-12-04"
+  },
+  {
+   "id": "RETENTION",
+   "question": "retention and capacity, RTR-1..8",
+   "runs": 0,
+   "result": "11 sealed bundles mirrored",
+   "status": "SEALED_MIRROR",
+   "repo": "https://github.com/cainstudio/cain-42-retention-rsi"
+  },
+  {
+   "id": "SIA-DISCOVERY",
+   "question": "SIA discovery and allocation line",
+   "runs": 0,
+   "result": "22 sealed bundles mirrored",
+   "status": "SEALED_MIRROR",
+   "repo": "https://github.com/cainstudio/cain-42-rsi-discovery-line"
+  },
+  {
+   "id": "SUPERORGANISM-LOOP",
+   "question": "one governed memory across loops",
+   "runs": 0,
+   "result": "2 sealed bundles mirrored",
+   "status": "SEALED_MIRROR",
+   "repo": "https://github.com/cainstudio/cain-42-superorganism-loop-evidence"
+  },
+  {
+   "id": "DECISION-GOV",
+   "question": "manifest, registry, value and proxy constraints",
+   "runs": 0,
+   "result": "9 sealed bundles mirrored",
+   "status": "SEALED_MIRROR",
+   "repo": "https://github.com/cainstudio/cain-42-decision-governance-line"
   }
  ]
 }

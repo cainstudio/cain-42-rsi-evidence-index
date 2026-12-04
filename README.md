@@ -16,6 +16,10 @@ One index for the new, executed RSI evidence. Every number below is in `index.js
 | ARC-LEDGER | every ARC-AGI-1 result, scoped | 950 | 2/400, 3/400, 10/400 full; Sonnet 29/150 lower bound | mixed scopes | [link](https://github.com/cainstudio/cain-42-arc-results-ledger) |
 | SCORING-BUG | why the run recorded 0 | 34 | buggy **0**, fixed **29** | corrected | [link](https://github.com/cainstudio/cain-42-arc-scoring-bug) |
 | REPLICATION | clean-clone verifiers | 6 repos | **6/6 PASS** | record-level | [link](https://github.com/cainstudio/cain-42-rsi-replication-2026-12-04) |
+| RETENTION | RTR-1..8 sealed bundles | 11 | capacity/retention evidence | mirror | [link](https://github.com/cainstudio/cain-42-retention-rsi) |
+| SIA-DISCOVERY | SIA line sealed bundles | 22 | allocation/discovery evidence | mirror | [link](https://github.com/cainstudio/cain-42-rsi-discovery-line) |
+| SUPERORGANISM-LOOP | SML-1..2 | 2 | loop efficiency evidence | mirror | [link](https://github.com/cainstudio/cain-42-superorganism-loop-evidence) |
+| DECISION-GOV | decision-line sealed bundles | 9 | manifests/registries/proxy constraints | mirror | [link](https://github.com/cainstudio/cain-42-decision-governance-line) |
 
 ## What the evidence supports
 
