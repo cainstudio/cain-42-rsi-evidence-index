@@ -73,6 +73,14 @@
    "result": "buggy scorer 0, fixed scorer 29",
    "status": "CORRECTED",
    "repo": "https://github.com/cainstudio/cain-42-arc-scoring-bug"
+  },
+  {
+   "id": "REPLICATION",
+   "question": "do the artifacts re-verify from clean clones?",
+   "runs": 6,
+   "result": "6/6 PASS; SHAs recorded",
+   "status": "RECORD_LEVEL_REPLICATION",
+   "repo": "https://github.com/cainstudio/cain-42-rsi-replication-2026-12-04"
   }
  ]
 }

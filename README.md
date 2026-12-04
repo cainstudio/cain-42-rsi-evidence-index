@@ -15,6 +15,7 @@ One index for the new, executed RSI evidence. Every number below is in `index.js
 | SONNET-VS-DSL | same 150 tasks, model vs local DSL | 300 | Sonnet 29/34; E280 DSL 4/150 at $0 | descriptive, not a ranking | [link](https://github.com/cainstudio/cain-42-arc-sonnet-vs-dsl) |
 | ARC-LEDGER | every ARC-AGI-1 result, scoped | 950 | 2/400, 3/400, 10/400 full; Sonnet 29/150 lower bound | mixed scopes | [link](https://github.com/cainstudio/cain-42-arc-results-ledger) |
 | SCORING-BUG | why the run recorded 0 | 34 | buggy **0**, fixed **29** | corrected | [link](https://github.com/cainstudio/cain-42-arc-scoring-bug) |
+| REPLICATION | clean-clone verifiers | 6 repos | **6/6 PASS** | record-level | [link](https://github.com/cainstudio/cain-42-rsi-replication-2026-12-04) |
 
 ## What the evidence supports
 
