@@ -1,0 +1,46 @@
+{
+ "schema": "cain42.rsi.evidence.index.v1",
+ "status": "AGI: NOT ESTABLISHED - RSI: EXPERIMENTAL",
+ "entries": [
+  {
+   "id": "EXP-3",
+   "question": "held-out admission repairs an incomplete library",
+   "runs": 20000,
+   "result": "ADMIT 1.000 vs BASE8 0.526, COLD_2X 0.689",
+   "status": "all four hypotheses supported",
+   "repo": "https://github.com/cainstudio/cain-42-rsi-exp-003"
+  },
+  {
+   "id": "CAP-1",
+   "question": "memory capacity 8-128 over 56 behaviours",
+   "runs": 75000,
+   "result": "blind growth 1.000 at 128; admission 1.000 at 64 vs growth 0.633",
+   "status": "CAPACITY_IS_THE_BINDING_CONSTRAINT",
+   "repo": "https://github.com/cainstudio/cain-42-rsi-capacity"
+  },
+  {
+   "id": "CAP-2",
+   "question": "capacity 32-512 over 160 behaviours",
+   "runs": 126000,
+   "result": "admission 1.000 at 160; blind growth 1.000 at 256; H3 seed-dependent",
+   "status": "CAPACITY_SCALING_PARTIAL",
+   "repo": "https://github.com/cainstudio/cain-42-rsi-capacity-scaling"
+  },
+  {
+   "id": "ARC-AGI",
+   "question": "frontier external benchmark",
+   "runs": 520,
+   "result": "ARC-AGI-1 10/400 (2.5%); ARC-AGI-2 0/120",
+   "status": "NOT AGI",
+   "repo": "https://github.com/cainstudio/cain-42-benchmark-arc-agi"
+  },
+  {
+   "id": "NAME-CLAIM",
+   "question": "is CAIN-42 an AGI-RSI superorganism?",
+   "runs": 0,
+   "result": "five declared criteria fail",
+   "status": "AGI_RSI_SUPERORGANISM_NOT_SUPPORTED_BY_EVIDENCE",
+   "repo": "https://github.com/cainstudio/cain-42-agi-rsi-claim-audit"
+  }
+ ]
+}

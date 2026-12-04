@@ -1,0 +1,34 @@
+# CAIN-42 — RSI evidence index
+
+**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL**
+
+One index for the new, executed RSI evidence. Every number below is in `index.json` and is re-checked by `verify_index.py` against the published result files in `data/`.
+
+| ID | Question | Runs | Result | Status | Repo |
+|---|---|---:|---|---|---|
+| EXP-3 | can held-out admission repair an incomplete library? | 20,000 | ADMIT **1.000** vs BASE8 0.526, 2× 0.689 | four hypotheses supported | [link](https://github.com/cainstudio/cain-42-rsi-exp-003) |
+| CAP-1 | capacity 8–128 over 56 behaviours | 75,000 | growth **1.000 at 128**; admission 1.000 at 64 vs 0.633 | capacity is the constraint | [link](https://github.com/cainstudio/cain-42-rsi-capacity) |
+| CAP-2 | capacity 32–512 over 160 behaviours | 126,000 | admission **1.000 at 160**; growth 1.000 at 256 | **PARTIAL** (H3 seed-dependent) | [link](https://github.com/cainstudio/cain-42-rsi-capacity-scaling) |
+| ARC-AGI | frontier external benchmark | 520 | ARC-AGI-1 **10/400 (2.5%)**; ARC-AGI-2 **0/120** | not AGI | [link](https://github.com/cainstudio/cain-42-benchmark-arc-agi) |
+| NAME-CLAIM | is CAIN-42 an AGI–RSI superorganism? | 0 | five declared criteria fail | **NOT supported** | [link](https://github.com/cainstudio/cain-42-agi-rsi-claim-audit) |
+
+## What the evidence supports
+
+- **Capacity is the binding constraint** in a constructed loop: below the number of distinct behaviours, capability collapses; at that capacity, verified admission reaches the ceiling; blind growth needs behaviours + distractors.
+- **Held-out admission beats uncurated growth** when the library is incomplete.
+- **ARC-AGI capability is 2.5%** on the official ARC-AGI-1 evaluation with the project's object-centric DSL — real, reproducible, and nowhere near AGI.
+
+## What it does not support
+
+- AGI, true RSI, or "maximum intelligence". The name claim fails all five declared criteria; 0 external attestations.
+- Generalisation beyond constructed membership tasks. ARC is the external check, and 2.5% is the honest number.
+
+## Reproduce
+
+```bash
+python3 verify_index.py   # PASS
+```
+
+The index is record-level: it checks the published result files, not a re-execution of every study. Each linked repo carries its own rows, verifier and signature.
+
+**AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL.**

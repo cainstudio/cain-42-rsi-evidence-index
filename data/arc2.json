@@ -1,0 +1,10 @@
+{
+ "split": "evaluation",
+ "dataset_sha256": "270f2ef8adafa0d0df099a9335d6ff27f25838de75af3ce778e4c872228b9958",
+ "total_tasks": 120,
+ "train_exact_matched": 0,
+ "test_exact_solved": 0,
+ "solve_rate": 0.0,
+ "solved_task_ids": [],
+ "witnesses": []
+}
