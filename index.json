@@ -41,6 +41,22 @@
    "result": "five declared criteria fail",
    "status": "AGI_RSI_SUPERORGANISM_NOT_SUPPORTED_BY_EVIDENCE",
    "repo": "https://github.com/cainstudio/cain-42-agi-rsi-claim-audit"
+  },
+  {
+   "id": "FRONTIER-RUN",
+   "question": "what does a frontier model do on ARC-AGI-1 with $3.19?",
+   "runs": 150,
+   "result": "68 answered, 82 credit-blocked, 34 parseable, 0 correct, $1.61",
+   "status": "BLOCKED_CREDIT",
+   "repo": "https://github.com/cainstudio/cain-42-arc-credit-run-2026-12-04"
+  },
+  {
+   "id": "SONNET-VS-DSL",
+   "question": "same 150 ARC tasks: Sonnet vs local DSL",
+   "runs": 300,
+   "result": "Sonnet 34 parseable/0 correct; E280 DSL 4/150 at $0",
+   "status": "DESCRIPTIVE_NOT_A_BENCHMARK",
+   "repo": "https://github.com/cainstudio/cain-42-arc-sonnet-vs-dsl"
   }
  ]
 }

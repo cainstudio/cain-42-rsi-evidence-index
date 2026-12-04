@@ -10,6 +10,8 @@ def main():
     a1=json.loads((H/"data/arc1.json").read_text())
     a2=json.loads((H/"data/arc2.json").read_text())
     claim=json.loads((H/"data/name_claim.json").read_text())
+    fr=json.loads((H/"data/frontier_run.json").read_text())
+    cmp_=json.loads((H/"data/arc_compare.json").read_text())
     if abs(cap1["pooled_rates"]["128"]["GROW"]-1.0)>1e-9: failures.append("cap1 growth128")
     if abs(cap1["pooled_rates"]["64"]["ADMIT"]-1.0)>1e-9: failures.append("cap1 admit64")
     if abs(cap2["pooled_rates"]["160"]["ADMIT"]-1.0)>1e-9: failures.append("cap2 admit160")
@@ -17,8 +19,10 @@ def main():
     if a1["test_exact_solved"]!=10: failures.append("arc1")
     if a2["test_exact_solved"]!=0: failures.append("arc2")
     if claim["verdict"]!="AGI_RSI_SUPERORGANISM_NOT_SUPPORTED_BY_EVIDENCE": failures.append("claim verdict")
+    if fr["status"]!="BLOCKED_CREDIT" or fr["benchmark_score"] is not None: failures.append("frontier run")
+    if cmp_["status"]!="DESCRIPTIVE_NOT_A_BENCHMARK": failures.append("sonnet vs dsl")
     seen={e["id"] for e in idx["entries"]}
-    for need in ("EXP-3","CAP-1","CAP-2","ARC-AGI","NAME-CLAIM"):
+    for need in ("EXP-3","CAP-1","CAP-2","ARC-AGI","NAME-CLAIM","FRONTIER-RUN","SONNET-VS-DSL"):
         if need not in seen: failures.append("missing "+need)
     print(json.dumps({"entries":len(seen),"cap1_growth128":cap1["pooled_rates"]["128"]["GROW"],
                       "cap2_admit160":cap2["pooled_rates"]["160"]["ADMIT"],"arc1":f"{a1['test_exact_solved']}/{a1['total_tasks']}",
